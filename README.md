@@ -2,12 +2,8 @@
 IS325 Dart Assignment – Group 05
 
  Group Members
-
 1.ISACK RESPICIUS NDYETABURA-32841/T.2024
 2.THOBIAS MGAYWA MLEBUS-32451/ T.2024
-3..MAGRET EMANUEL EZEKIEL-31976/T.2023
-4.PETER FREDY PANGALASI-34817/T2024
-
  
 Assignment Description
 This assignment contains five dart programming 
